@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Secrets / API keys
+.env
+
+# Database files
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary output / reports
+output/
