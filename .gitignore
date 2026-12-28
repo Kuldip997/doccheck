@@ -13,3 +13,5 @@ __pycache__/
 
 # Temporary output / reports
 output/
+
+.pytest_cache/
